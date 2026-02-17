@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="CarManagementSystem.BLL/CarManagementSystem.BLL.csproj" />
+  <Project Path="CarManagementSystem.DAL/CarManagementSystem.DAL.csproj" />
+  <Project Path="StartPoint/StartPoint.csproj" Id="93087768-90f7-437d-aedd-9ae9141b5cc0" />
+</Solution>
